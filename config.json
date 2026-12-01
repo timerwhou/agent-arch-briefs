@@ -1,0 +1,21 @@
+{
+  "content": {
+    "form": "briefing",
+    "language": "中文（简体）",
+    "web_research": true,
+    "recent_titles_avoid": 10,
+    "themes": [
+      "Agent 架构模式：ReAct、Plan-and-Execute、Reflexion、多智能体协作与角色分工",
+      "上下文工程与记忆：RAG 演进、长期记忆、上下文压缩与检索策略",
+      "工具调用与协议生态：MCP、A2A、函数调用沙箱与权限模型",
+      "编排与运行时：工作流引擎、事件驱动、状态机、持久化执行",
+      "可靠性工程：评测、可观测性、追踪回放、失败恢复与降级",
+      "成本与延迟优化：模型路由、缓存、推测执行、小模型蒸馏"
+    ],
+    "extra_instructions": ""
+  },
+  "output": {
+    "dir": "briefings",
+    "index": "index.md"
+  }
+}
