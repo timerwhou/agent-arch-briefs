@@ -18,6 +18,7 @@
    ```
 
 4. 运行 `./reindex.sh` 重建 `index.md`。
+5. 运行 `./publish.sh` 推送到 GitHub 私有仓库（`timerwhou/agent-arch-briefs`）。
 
 ## 形式
 
